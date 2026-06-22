@@ -1,0 +1,19 @@
+
+#hello {
+     background-color: red;
+     margin: 20px;
+     color: rgb(21, 19, 19);
+}
+.f1
+{
+     color: blue;
+     margin: 20px;
+     color: rgb(21, 19, 19);
+}
+.container
+{
+    background-image: url("https://www.w3schools.com/css/img_fjords.jpg");
+     background-size: cover;
+    
+     
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0        ">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Registration Form </h1>
+    <form action="#"><center>
+        <label class="f1" for="fname">First name:</label>
+        <input type="text" id="fname" name="fname" required placeholder="First name"><br><br>
+        <label class="f1" for="lname">Last name:</label>
+        <input type="text" id="lname" name="lname" required placeholder="Last name"><br><br>
+        <label class="f1" for="age">Age:</label>
+        <input type="number" id="age" name="age" required placeholder="Age"><br><br>
+        <label class="f1" for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+        <label class="f1" for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Email"><br><br>
+        <label class="f1" for="password">password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+        <select id="country" name="country" required>
+            <option value="">Select a country</option>
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+            <option value="australia">Australia</option>
+        </select><br><br>
+        <input type="submit" value="Submit">
+    </body>
+    </html>
